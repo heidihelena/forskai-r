@@ -1,0 +1,20 @@
+Package: forskai
+Title: Recoverability Testing for Research Design
+Version: 0.1.0
+Authors@R:
+    person("Heidi Helena", "Andersén", email = "pilot@forskai.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0001-5923-5865"))
+Description: Public entry point for ForskAI. Recoverability testing examines whether
+    a planned study can recover the effect it is meant to detect, before data
+    collection begins -- design evidence under stated assumptions, not a guarantee
+    of results. The Design Pilot service runs at <https://www.forskai.com>. This
+    package currently carries the project's identity and will grow into the thin
+    client for the hosted engine; the recoverability engine itself is not
+    distributed here.
+License: file LICENSE
+URL: https://www.forskai.com, https://github.com/heidihelena/forskai-r
+BugReports: https://github.com/heidihelena/forskai-r/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
